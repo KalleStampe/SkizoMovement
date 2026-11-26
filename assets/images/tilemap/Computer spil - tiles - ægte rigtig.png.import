@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8kj7ypk782kb"
-path="res://.godot/imported/Computer spil - Tiles rigtig.png-1429bf73824cafb39d69365e9f783024.ctex"
+uid="uid://j48fo1pjddnq"
+path="res://.godot/imported/Computer spil - tiles - ægte rigtig.png-cc25e675a637586e56c2682d75b5bf75.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/tilemap/Computer spil - Tiles rigtig.png"
-dest_files=["res://.godot/imported/Computer spil - Tiles rigtig.png-1429bf73824cafb39d69365e9f783024.ctex"]
+source_file="res://assets/images/tilemap/Computer spil - tiles - ægte rigtig.png"
+dest_files=["res://.godot/imported/Computer spil - tiles - ægte rigtig.png-cc25e675a637586e56c2682d75b5bf75.ctex"]
 
 [params]
 
