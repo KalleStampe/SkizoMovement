@@ -15,8 +15,6 @@ var score: int = 0
 var current_level_root: Node = null
 var minutes = 0
 var seconds = 0
-var best_time = INF
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	#setup level
@@ -93,12 +91,8 @@ func _on_exit_body_entered(body: Node2D) -> void:
 	var highscore_screen = load("res://scenes/highscores/highscore%s.tscn" % level).instantiate()
 	add_child(highscore_screen)
 	
-	highscore_screen.get_node("%CurrentTime").text = "Current Time: %d:%02d"% [minutes, seconds]
-	if total_time_seconds <= best_time:
-		best_time = total_time_seconds
-	var best_time_minutes  = int(best_time / 60)
-	var best_time_seconds = best_time - minutes * 60
-	highscore_screen.get_node("%BestTime").text = "Best Time:%d:%02d"% [best_time_minutes, best_time_seconds]
+	highscore_screen.get_node("%BestTime").text = "%d:%02d"% [minutes, seconds]
+
 	
 	highscore_screen.get_node ("%ContinueButton").continue_requested.connect(func():
 		highscore_screen.queue_free()

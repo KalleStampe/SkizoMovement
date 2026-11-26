@@ -42,14 +42,6 @@ offset_bottom = 71.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CurrentTime" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1425011970]
-unique_name_in_owner = true
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_7eo6x")
-theme_override_font_sizes/font_size = 80
-text = "Current time:"
-horizontal_alignment = 1
-
 [node name="BestTime" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1452399186]
 unique_name_in_owner = true
 layout_mode = 2
@@ -58,9 +50,13 @@ theme_override_font_sizes/font_size = 80
 text = "Best time:"
 horizontal_alignment = 1
 
-[node name="ContinueButton" parent="CanvasLayer/VBoxContainer" unique_id=390922012 instance=ExtResource("2_a5nfm")]
+[node name="ContinueButton" parent="CanvasLayer/VBoxContainer/BestTime" unique_id=390922012 instance=ExtResource("2_a5nfm")]
 unique_name_in_owner = true
-layout_mode = 2
+layout_mode = 0
+offset_left = 148.0
+offset_top = 106.5
+offset_right = 357.0
+offset_bottom = 165.5
 
 [node name="level_time" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1672535237]
 layout_mode = 2

@@ -42,14 +42,6 @@ offset_bottom = 71.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CurrentTime" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=844409636]
-unique_name_in_owner = true
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_d2sxe")
-theme_override_font_sizes/font_size = 80
-text = "Current time:"
-horizontal_alignment = 1
-
 [node name="BestTime" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1452399186]
 unique_name_in_owner = true
 layout_mode = 2
@@ -58,9 +50,13 @@ theme_override_font_sizes/font_size = 80
 text = "Best time:"
 horizontal_alignment = 1
 
-[node name="ContinueButton" parent="CanvasLayer/VBoxContainer" unique_id=390922012 instance=ExtResource("2_gr68j")]
+[node name="ContinueButton" parent="CanvasLayer/VBoxContainer/BestTime" unique_id=390922012 instance=ExtResource("2_gr68j")]
 unique_name_in_owner = true
-layout_mode = 2
+layout_mode = 0
+offset_left = 132.0
+offset_top = 124.5
+offset_right = 341.0
+offset_bottom = 183.5
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1706929853]
 zoom = Vector2(5, 5)
