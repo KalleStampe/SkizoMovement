@@ -1,0 +1,205 @@
+[gd_scene format=3 uid="uid://d3dfvvdkb01dy"]
+
+[ext_resource type="Script" uid="uid://cy7n74lk0bffi" path="res://scripts/apple.gd" id="1_whgpf"]
+[ext_resource type="Texture2D" uid="uid://btese7wsd0qlb" path="res://assets/images/Collectables/Collected.png" id="2_xniv1"]
+[ext_resource type="Texture2D" uid="uid://ccuqab26av046" path="res://assets/images/Collectables/Apple.png" id="3_aq6lu"]
+[ext_resource type="AudioStream" uid="uid://dr7ujghl5kx7y" path="res://assets/sfx/collect_apple.wav" id="4_xniv1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lpjo0"]
+atlas = ExtResource("2_xniv1")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bg8at"]
+atlas = ExtResource("2_xniv1")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6mdx"]
+atlas = ExtResource("2_xniv1")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ej78e"]
+atlas = ExtResource("2_xniv1")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vdkf2"]
+atlas = ExtResource("2_xniv1")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iedsf"]
+atlas = ExtResource("2_xniv1")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_whgpf"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xniv1"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aq6lu"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijhwc"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23p7q"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_frhxr"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pcg6e"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b3obn"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3pmdh"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awg33"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xt20"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rrsqo"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(352, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_exbc7"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(384, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sr4oh"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(416, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rf02o"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(448, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4vodo"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(480, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_34p5l"]
+atlas = ExtResource("3_aq6lu")
+region = Rect2(512, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rwko0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lpjo0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bg8at")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6mdx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ej78e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vdkf2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iedsf")
+}],
+"loop": 1,
+"name": &"collected",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_whgpf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xniv1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aq6lu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ijhwc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23p7q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_frhxr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pcg6e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b3obn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3pmdh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awg33")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3xt20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rrsqo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_exbc7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sr4oh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rf02o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4vodo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_34p5l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rwko0"]
+radius = 20.024984
+
+[node name="apple" type="Area2D" unique_id=1681090157]
+script = ExtResource("1_whgpf")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=955993157]
+texture_filter = 1
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_rwko0")
+animation = &"collected"
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=943264947]
+position = Vector2(0, -2)
+shape = SubResource("CircleShape2D_rwko0")
+
+[node name="CollectedSound" type="AudioStreamPlayer2D" parent="." unique_id=40260549]
+stream = ExtResource("4_xniv1")
+pitch_scale = 0.62
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]
+[connection signal="animation_looped" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_looped"]

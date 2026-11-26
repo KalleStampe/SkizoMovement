@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://fhn72s7el10w" path="res://assets/images/player/Jump (32x32).png" id="3_2hs0m"]
 [ext_resource type="Texture2D" uid="uid://etypsb53w87y" path="res://assets/images/player/Run (32x32).png" id="4_1jxqw"]
 [ext_resource type="AudioStream" uid="uid://dn88p514v0n24" path="res://assets/sfx/jump.wav" id="6_2hs0m"]
+[ext_resource type="AudioStream" uid="uid://4ca3utmxc22f" path="res://assets/sfx/death.wav" id="7_1jxqw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dw050"]
 atlas = ExtResource("1_hqtel")
@@ -151,8 +152,8 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_bwjto")
 }],
-"loop": 1,
-"name": &"hit",
+"loop": 0,
+"name": &"dying",
 "speed": 20.0
 }, {
 "frames": [{
@@ -253,9 +254,8 @@ script = ExtResource("1_sweqy")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=172949587]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_rwko0")
-animation = &"idle"
+animation = &"dying"
 autoplay = "idle"
-frame_progress = 0.10056985
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=529520994]
 position = Vector2(0.5, 2.833333)
@@ -263,3 +263,21 @@ shape = SubResource("RectangleShape2D_rwko0")
 
 [node name="JumpSound" type="AudioStreamPlayer2D" parent="." unique_id=1810778313]
 stream = ExtResource("6_2hs0m")
+
+[node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=1015088931]
+stream = ExtResource("7_1jxqw")
+pitch_scale = 1.8
+
+[node name="dashtimer" type="Timer" parent="." unique_id=646754534]
+wait_time = 0.125
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=667573651]
+limit_left = 0
+limit_top = 0
+limit_right = 4500
+limit_bottom = 1080
+position_smoothing_enabled = true
+drag_horizontal_enabled = true
+
+[connection signal="timeout" from="dashtimer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="dashtimer" to="." method="_on_dashtimer_timeout"]

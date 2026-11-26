@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://b8qoujh2vsvc1"]
+
+[ext_resource type="Texture2D" uid="uid://b1xyb16p5twei" path="res://assets/images/tilemap/Terrain (16x16).png" id="1_n41ed"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rwko0"]
+size = Vector2(46, 15)
+
+[sub_resource type="Animation" id="Animation_k55no"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_0qx0v"]
+resource_name = "move"
+length = 3.0000000000000004
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(80, 0), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ygoro"]
+_data = {
+&"RESET": SubResource("Animation_k55no"),
+&"move": SubResource("Animation_0qx0v")
+}
+
+[node name="movingplatform" type="Node2D" unique_id=862706025]
+position = Vector2(49, 35)
+scale = Vector2(3, 3)
+metadata/_edit_group_ = true
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=1586316120]
+
+[node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=1657134192]
+texture_filter = 1
+texture = ExtResource("1_n41ed")
+region_enabled = true
+region_rect = Rect2(97, 128, 46, 15)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=530542320]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_rwko0")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatableBody2D" unique_id=417961489]
+libraries/ = SubResource("AnimationLibrary_ygoro")
+autoplay = &"move"

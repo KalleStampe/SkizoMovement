@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://puwtmmu0ygk3"]
+
+[ext_resource type="FontFile" uid="uid://p0n4vkn867gf" path="res://assets/fonts/Square-Black.ttf" id="1_6xasa"]
+[ext_resource type="PackedScene" uid="uid://cpdp7dncq8ya4" path="res://scenes/continue_button.tscn" id="2_ph3i8"]
+[ext_resource type="Texture2D" uid="uid://dkockvovea65r" path="res://assets/images/backgrounds/Blue.png" id="3_ympmc"]
+
+[sub_resource type="GDScript" id="GDScript_l46w6"]
+script/source = "extends Control
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="highscore2" type="Control" unique_id=1067895935]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 962.0
+offset_top = 547.0
+offset_right = 1002.0
+offset_bottom = 587.0
+script = SubResource("GDScript_l46w6")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1996514262]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=1300303985]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -259.0
+offset_top = -71.5
+offset_right = 259.0
+offset_bottom = 71.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title screen" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1452399186]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_6xasa")
+theme_override_font_sizes/font_size = 80
+text = "Best time:"
+horizontal_alignment = 1
+
+[node name="ContinueButton" parent="CanvasLayer/VBoxContainer" unique_id=390922012 instance=ExtResource("2_ph3i8")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1706929853]
+zoom = Vector2(5, 5)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1734461540]
+position = Vector2(488.00006, 266.50012)
+scale = Vector2(45.500004, 26.796877)
+texture = ExtResource("3_ympmc")
