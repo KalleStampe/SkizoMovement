@@ -7,7 +7,7 @@ extends Node2D
 @onready var timer: Timer = $HUD/Timer
 @onready var total_time_seconds : int = 0
 
-signal level_complete_time(minutes:int, seconds:int)
+#signal level_complete_time(minutes:int, seconds:int)
 
 var level: int = 2
 const final_level = 3
@@ -86,13 +86,13 @@ func _on_exit_body_entered(body: Node2D) -> void:
 		return
 	body.can_move = false
 	hud.hide()
-	
+	timer.stop()
 	#level_complete_time.emit(minutes, seconds)
 	var highscore_screen = load("res://scenes/highscores/highscore%s.tscn" % level).instantiate()
 	add_child(highscore_screen)
 	
-	highscore_screen.get_node("%MinutesLabel").text = "%d" % minutes
-	highscore_screen.get_node("%SecondsLabel").text = "%02d" % seconds
+	highscore_screen.get_node("%BestTime").text = "%d:%02d"% [minutes, seconds]
+
 	
 	highscore_screen.get_node ("%ContinueButton").continue_requested.connect(func():
 		highscore_screen.queue_free()
@@ -103,6 +103,7 @@ func next_level():
 	if level < final_level:
 		level += 1
 		await _load_level(level, false, false, true, true)
+		timer.start()
 	else:
 		game_win()
 
