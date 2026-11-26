@@ -42,7 +42,8 @@ offset_bottom = 71.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Title screen" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1452399186]
+[node name="BestTime" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1452399186]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_6xasa")
 theme_override_font_sizes/font_size = 80

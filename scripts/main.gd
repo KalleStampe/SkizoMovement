@@ -9,7 +9,7 @@ extends Node2D
 
 signal level_complete_time(minutes:int, seconds:int)
 
-var level: int = 1
+var level: int = 2
 const final_level = 3
 var score: int = 0
 var current_level_root: Node = null
@@ -87,12 +87,13 @@ func _on_exit_body_entered(body: Node2D) -> void:
 	body.can_move = false
 	hud.hide()
 	
-	level_complete_time.emit(minutes, seconds)
-	
-	
-	
+	#level_complete_time.emit(minutes, seconds)
 	var highscore_screen = load("res://scenes/highscores/highscore%s.tscn" % level).instantiate()
 	add_child(highscore_screen)
+	
+	highscore_screen.get_node("%MinutesLabel").text = "%d" % minutes
+	highscore_screen.get_node("%SecondsLabel").text = "%02d" % seconds
+	
 	highscore_screen.get_node ("%ContinueButton").continue_requested.connect(func():
 		highscore_screen.queue_free()
 		hud.show()
@@ -115,6 +116,7 @@ func increase_score() -> void:
 
 
 func _on_timer_timeout() -> void:
+	
 	total_time_seconds += 1
 	minutes = int(total_time_seconds / 60)
 	seconds = total_time_seconds - minutes * 60
