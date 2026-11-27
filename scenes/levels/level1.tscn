@@ -130,8 +130,7 @@ size = Vector2(20, 53.33333)
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=762525991]
 texture_filter = 1
-offset_left = 48.0
-offset_right = 5280.0
+offset_right = 5232.0
 offset_bottom = 1080.0
 texture = ExtResource("1_2r1tl")
 stretch_mode = 1
@@ -148,6 +147,9 @@ tile_set = SubResource("TileSet_crlut")
 
 [node name="Player" parent="." unique_id=427510463 instance=ExtResource("3_plydf")]
 position = Vector2(55, 517)
+
+[node name="Camera2D" parent="Player" index="5" unique_id=667573651]
+limit_right = 5200
 
 [node name="Enemies" type="Node2D" parent="." unique_id=7297140]
 
@@ -204,3 +206,5 @@ position = Vector2(1536, 1104)
 
 [connection signal="body_entered" from="flag/Exit" to="Player" method="_on_exit_body_entered"]
 [connection signal="body_shape_entered" from="flag/Exit" to="Player" method="_on_exit_body_shape_entered"]
+
+[editable path="Player"]

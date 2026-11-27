@@ -137,6 +137,9 @@ tile_set = SubResource("TileSet_7eb4w")
 [node name="Player" parent="." unique_id=427510463 instance=ExtResource("3_8w0pe")]
 position = Vector2(55, 517)
 
+[node name="Camera2D" parent="Player" index="5" unique_id=667573651]
+limit_right = 2780
+
 [node name="Enemies" type="Node2D" parent="." unique_id=7297140]
 
 [node name="Apples" type="Node2D" parent="." unique_id=1457333153]
@@ -182,3 +185,5 @@ position = Vector2(1172, 1080)
 
 [connection signal="body_entered" from="flag/Exit" to="Player" method="_on_exit_body_entered"]
 [connection signal="body_shape_entered" from="flag/Exit" to="Player" method="_on_exit_body_shape_entered"]
+
+[editable path="Player"]

@@ -137,6 +137,9 @@ tile_set = SubResource("TileSet_k0mew")
 [node name="Player" parent="." unique_id=427510463 instance=ExtResource("3_k0mew")]
 position = Vector2(0, 528)
 
+[node name="Camera2D" parent="Player" index="5" unique_id=667573651]
+limit_right = 4220
+
 [node name="Enemies" type="Node2D" parent="." unique_id=7297140]
 
 [node name="Apples" type="Node2D" parent="." unique_id=1457333153]
@@ -167,3 +170,5 @@ shape = SubResource("RectangleShape2D_xxuwf")
 
 [connection signal="body_entered" from="flag/Exit" to="Player" method="_on_exit_body_entered"]
 [connection signal="body_shape_entered" from="flag/Exit" to="Player" method="_on_exit_body_shape_entered"]
+
+[editable path="Player"]
