@@ -123,7 +123,7 @@ size = Vector2(20, 53.33333)
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=762525991]
 texture_filter = 1
-offset_right = 2784.0
+offset_right = 2928.0
 offset_bottom = 1080.0
 texture = ExtResource("1_frjko")
 stretch_mode = 1
@@ -152,7 +152,7 @@ position = Vector2(1273, 493)
 
 [node name="flag" type="AnimatedSprite2D" parent="." unique_id=575316135]
 texture_filter = 1
-position = Vector2(1881, 465)
+position = Vector2(2880, 192)
 scale = Vector2(1.8, 1.8)
 sprite_frames = SubResource("SpriteFrames_rwko0")
 autoplay = "default"

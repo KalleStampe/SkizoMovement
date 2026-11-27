@@ -174,13 +174,13 @@ position = Vector2(1273, 493)
 
 [node name="flag" type="AnimatedSprite2D" parent="." unique_id=575316135]
 texture_filter = 1
-position = Vector2(480, 480)
+position = Vector2(4368, 864)
 scale = Vector2(2.400001, 2.3999999)
 sprite_frames = SubResource("SpriteFrames_rwko0")
 autoplay = "default"
 
 [node name="Exit" type="Area2D" parent="flag" unique_id=2134495362]
-position = Vector2(100.00004, -72.00001)
+position = Vector2(100.000046, -60.000015)
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="flag/Exit" unique_id=305287179]
