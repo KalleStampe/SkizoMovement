@@ -119,6 +119,8 @@ size = Vector2(20, 53.33333)
 
 [node name="LevelRoot" type="Node2D" unique_id=1610400739]
 
+[node name="Killzone2" parent="." unique_id=1975176476 instance=ExtResource("7_f7rt6")]
+
 [node name="TextureRect" type="TextureRect" parent="." unique_id=762525991]
 texture_filter = 1
 offset_right = 2784.0
@@ -175,7 +177,7 @@ position = Vector2(2624, 325)
 [node name="movingplatform3" parent="movingplatforms" unique_id=1276307823 instance=ExtResource("6_frjko")]
 position = Vector2(2624, 517)
 
-[node name="Killzone" parent="." unique_id=1975176476 instance=ExtResource("7_f7rt6")]
+[node name="Killzone" parent="." unique_id=1297975597 instance=ExtResource("7_f7rt6")]
 position = Vector2(1172, 1080)
 
 [connection signal="body_entered" from="flag/Exit" to="Player" method="_on_exit_body_entered"]
