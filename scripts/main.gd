@@ -10,17 +10,14 @@ extends Node2D
 
 #signal level_complete_time(minutes:int, seconds:int)
 
-<<<<<<< Updated upstream
-var level: int = 2
-=======
+
 var level: int = 1
->>>>>>> Stashed changes
+
 const final_level = 3
 var score: int = 0
 var current_level_root: Node = null
 var minutes = 0
 var seconds = 0
-var best_time_int = INF
 var best_times: Dictionary = {}
 
 # Called when the node enters the scene tree for the first time.
@@ -68,6 +65,9 @@ func _load_level(level_number: int, first_load: bool, reset_score: bool, reset_m
 		#fade in
 		await _fade(0.0)
 func _setup_level(level_root: Node) -> void:
+	var Killzone = level_root.get_node_or_null("Killzone")
+	if Killzone:
+		Killzone.player_died.connect(_on_player_died)
 #connect exit
 	var exit_area = level_root.get_node_or_null("flag/Exit")
 	exit_area.body_entered.connect(_on_exit_body_entered)
@@ -105,12 +105,9 @@ func _on_exit_body_entered(body: Node2D) -> void:
 		best_times[level] = total_time_seconds
 	
 	
-	var best_minutes = int(best_time_int/ 60)
-	var best_seconds = best_time_int - best_minutes * 60
-	
 	var best: int = best_times[level]
-	highscore_screen.get_node("%BestTime").text = "%d:%02d"% [minutes, seconds]
-	highscore_screen.get_node("%level_time").text = "%d:%02d"% [minutes, seconds]
+	highscore_screen.get_node("%level_time").text = "Time: %d:%02d" % [total_time_seconds / 60, total_time_seconds % 60]
+	highscore_screen.get_node("%BestTime").text = "Best Time: %d:%02d" % [best / 60, best % 60]
 	
 	highscore_screen.get_node ("%ContinueButton").continue_requested.connect(func():
 		highscore_screen.queue_free()
@@ -123,15 +120,15 @@ func _on_exit_body_entered(body: Node2D) -> void:
 		next_level(true), CONNECT_ONE_SHOT)
 	
 func next_level(retry: bool):
-	if level < final_level:
-		
-		level +=1
 		if retry:
-			level -= 1
-		await _load_level(level, false, false, true, true)
-		timer.start()
-	else:
-		game_win()
+			await _load_level(level, false, false, true, true)
+			timer.start()
+		elif level < final_level:
+			level +=1
+			await _load_level(level, false, false, true, true)
+			timer.start()
+		else:
+			game_win()
 
 func game_win() -> void:
 	get_tree().change_scene_to_file("res://scenes/gamewin.tscn")
