@@ -120,7 +120,7 @@ size = Vector2(24.444336, 154.99997)
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=762525991]
 texture_filter = 1
-offset_right = 5545.0
+offset_right = 4368.0
 offset_bottom = 1080.0
 texture = ExtResource("1_ok6xr")
 stretch_mode = 1

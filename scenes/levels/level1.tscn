@@ -2,8 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://dkockvovea65r" path="res://assets/images/backgrounds/Blue.png" id="1_2r1tl"]
 [ext_resource type="Texture2D" uid="uid://j48fo1pjddnq" path="res://assets/images/tilemap/Computer spil - tiles - ægte rigtig.png" id="2_2r1tl"]
+[ext_resource type="Texture2D" uid="uid://1cu2e2d8v012" path="res://assets/images/Traps/Spikes/Idle.png" id="3_5ntmo"]
 [ext_resource type="PackedScene" uid="uid://dl61bevaqmdte" path="res://scenes/player.tscn" id="3_plydf"]
 [ext_resource type="PackedScene" uid="uid://d3dfvvdkb01dy" path="res://scenes/apple.tscn" id="4_5ntmo"]
+[ext_resource type="PackedScene" uid="uid://cvgj7f0r2tb4d" path="res://scenes/snail.tscn" id="5_nfihu"]
 [ext_resource type="Texture2D" uid="uid://nu01r5earu5a" path="res://assets/images/tilemap/Checkpoint (Flag Idle)(64x64).png" id="5_nkeig"]
 [ext_resource type="PackedScene" uid="uid://b8qoujh2vsvc1" path="res://scenes/movingplatform.tscn" id="6_nfihu"]
 [ext_resource type="PackedScene" uid="uid://wppnxipax2a" path="res://scenes/killzone.tscn" id="7_lgguw"]
@@ -35,6 +37,13 @@ texture_region_size = Vector2i(710, 710)
 tile_size = Vector2i(710, 710)
 physics_layer_0/collision_layer = 1
 sources/3 = SubResource("TileSetAtlasSource_2r1tl")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lgguw"]
+texture = ExtResource("3_5ntmo")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_crlut"]
+sources/0 = SubResource("TileSetAtlasSource_lgguw")
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2r1tl"]
 atlas = ExtResource("5_nkeig")
@@ -117,11 +126,12 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xxuwf"]
 size = Vector2(20, 53.33333)
 
-[node name="LevelRoot" type="Node2D" unique_id=1610400739]
+[node name="LevelRoot2" type="Node2D" unique_id=1610400739]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=762525991]
 texture_filter = 1
-offset_right = 6384.0
+offset_left = 48.0
+offset_right = 5280.0
 offset_bottom = 1080.0
 texture = ExtResource("1_2r1tl")
 stretch_mode = 1
@@ -129,15 +139,29 @@ stretch_mode = 1
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=489458685]
 texture_filter = 1
 scale = Vector2(0.068, 0.068)
-tile_map_data = PackedByteArray("AAAKwpqyAwAAAAAAAACBPvqbAwAAAAAAAABXQhKfAwAAAAAAAAAAAAwAAwAAAAAAAAABAAwAAwAAAAAAAAACAAwAAwAAAAAAAAADAAwAAwAAAAAAAAAEAAwAAwAAAAAAAAA=")
+tile_map_data = PackedByteArray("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AABLAAsAAwAAAAAAAABMAAoAAwAAAAAAAABNAAoAAwAAAAAAAABNAAkAAwAAAAAAAABOAAkAAwAAAAAAAABPAAoAAwADAAAAAABPAAsAAwADAAAAAABQAAsAAwADAAAAAABQAAwAAwADAAAAAABQAA0AAwADAAAAAABRAA0AAwADAAAAAABRAA4AAwADAAAAAABRAA8AAwADAAAAAABSAA8AAwADAAAAAABTABAAAwADAAAAAABTABEAAwADAAAAAABUABEAAwADAAAAAABVABEAAwADAAAAAABVABIAAwADAAAAAABWABIAAwADAAAAAABWABMAAwADAAAAAABXABMAAwADAAAAAABYABMAAwADAAAAAABYABQAAwADAAAAAABZABQAAwADAAAAAABaABQAAwADAAAAAABbABQAAwADAAAAAABbABUAAwADAAAAAABcABUAAwADAAAAAABdABUAAwADAAAAAABeABUAAwADAAAAAABfABUAAwADAAAAAABgABUAAwADAAAAAABhABUAAwADAAAAAABhABQAAwACAAAAAABiABQAAwACAAAAAABjABQAAwACAAAAAABkABQAAwACAAAAAABlABQAAwACAAAAAABlABUAAwADAAAAAABmABUAAwADAAAAAABnABUAAwADAAAAAABoABUAAwADAAAAAABpABUAAwADAAAAAABqABUAAwADAAAAAABrABUAAwADAAAAAABrABQAAwADAAAAAABrABMAAwADAAAAAABrABIAAwADAAAAAABrABEAAwADAAAAAABrABAAAwADAAAAAABrAA8AAwADAAAAAABrAA4AAwADAAAAAABrAA0AAwADAAAAAABrAAwAAwADAAAAAABrAAsAAwADAAAAAABrAAoAAwADAAAAAABrAAkAAwADAAAAAABrAAgAAwADAAAAAABrAAcAAwADAAAAAABrAAYAAwADAAAAAABrAAUAAwADAAAAAABrAAQAAwADAAAAAABiABEAAwADAAAAAABjABEAAwADAAAAAABlABEAAwADAAAAAABkABEAAwADAAAAAABmAA4AAwADAAAAAABoAA4AAwADAAAAAABnAA4AAwADAAAAAABeAAwAAwADAAAAAABfAAwAAwADAAAAAABgAAwAAwADAAAAAABhAAwAAwADAAAAAABkAAgAAwADAAAAAABlAAgAAwADAAAAAABnAAgAAwADAAAAAABmAAgAAwADAAAAAABeAAYAAwADAAAAAABdAAYAAwADAAAAAABcAAYAAwADAAAAAABbAAYAAwADAAAAAABaAAYAAwADAAAAAABWAAIAAwADAAAAAABYAAIAAwADAAAAAABXAAIAAwADAAAAAABZAAIAAwADAAAAAABkABUAAwADAAAAAABjABUAAwADAAAAAABiABUAAwADAAAAAABgABQAAwACAAAAAAA=")
 tile_set = SubResource("TileSet_8a7m2")
+
+[node name="SpikeMap" type="TileMapLayer" parent="." unique_id=1301457806]
+texture_filter = 1
+tile_set = SubResource("TileSet_crlut")
 
 [node name="Player" parent="." unique_id=427510463 instance=ExtResource("3_plydf")]
 position = Vector2(55, 517)
 
 [node name="Enemies" type="Node2D" parent="." unique_id=7297140]
 
+[node name="Snail" parent="Enemies" unique_id=1750437873 instance=ExtResource("5_nfihu")]
+position = Vector2(2688, 96)
+
+[node name="Snail2" parent="Enemies" unique_id=1146726802 instance=ExtResource("5_nfihu")]
+position = Vector2(1728, 432)
+
+[node name="Snail3" parent="Enemies" unique_id=1545147978 instance=ExtResource("5_nfihu")]
+position = Vector2(5040, 960)
+
 [node name="Apples" type="Node2D" parent="." unique_id=1457333153]
+position = Vector2(3024, 864)
 
 [node name="apple" parent="Apples" unique_id=1681090157 instance=ExtResource("4_5ntmo")]
 position = Vector2(565, 497)
@@ -150,30 +174,30 @@ position = Vector2(1273, 493)
 
 [node name="flag" type="AnimatedSprite2D" parent="." unique_id=575316135]
 texture_filter = 1
-position = Vector2(1881, 465)
-scale = Vector2(1.8, 1.8)
+position = Vector2(5184, 144)
+scale = Vector2(2.400001, 2.3999999)
 sprite_frames = SubResource("SpriteFrames_rwko0")
 autoplay = "default"
 
 [node name="Exit" type="Area2D" parent="flag" unique_id=2134495362]
-position = Vector2(15.555557, 2.2222233)
+position = Vector2(100.00004, -72.00001)
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="flag/Exit" unique_id=305287179]
-position = Vector2(0, 2.777771)
+position = Vector2(-99.999954, 72.00001)
 shape = SubResource("RectangleShape2D_xxuwf")
 
 [node name="movingplatforms" type="Node2D" parent="." unique_id=470736376]
 position = Vector2(64, 11)
 
 [node name="movingplatform" parent="movingplatforms" unique_id=862706025 instance=ExtResource("6_nfihu")]
-position = Vector2(778.00006, 573)
+position = Vector2(2912.0002, 709)
 
 [node name="movingplatform2" parent="movingplatforms" unique_id=150259611 instance=ExtResource("6_nfihu")]
-position = Vector2(429.00003, 573)
+position = Vector2(2480, 709)
 
 [node name="movingplatform3" parent="movingplatforms" unique_id=1276307823 instance=ExtResource("6_nfihu")]
-position = Vector2(1127, 575)
+position = Vector2(2048, 709)
 
 [node name="Killzone" parent="." unique_id=1975176476 instance=ExtResource("7_lgguw")]
 position = Vector2(1172, 1080)
