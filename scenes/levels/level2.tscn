@@ -3,9 +3,19 @@
 [ext_resource type="PackedScene" uid="uid://wppnxipax2a" path="res://scenes/killzone.tscn" id="1_dj4wq"]
 [ext_resource type="Texture2D" uid="uid://dkockvovea65r" path="res://assets/images/backgrounds/Blue.png" id="1_ok6xr"]
 [ext_resource type="Texture2D" uid="uid://j48fo1pjddnq" path="res://assets/images/tilemap/Computer spil - tiles - ægte rigtig.png" id="2_ok6xr"]
+[ext_resource type="Texture2D" uid="uid://1cu2e2d8v012" path="res://assets/images/Traps/Spikes/Idle.png" id="3_dj4wq"]
 [ext_resource type="PackedScene" uid="uid://dl61bevaqmdte" path="res://scenes/player.tscn" id="3_k0mew"]
 [ext_resource type="PackedScene" uid="uid://d3dfvvdkb01dy" path="res://scenes/apple.tscn" id="5_oyk6k"]
 [ext_resource type="Texture2D" uid="uid://nu01r5earu5a" path="res://assets/images/tilemap/Checkpoint (Flag Idle)(64x64).png" id="6_gycjm"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k0mew"]
+texture = ExtResource("3_dj4wq")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.036044, 3.4173164, 3.5971737, 2.8777409, 6.115196, 8, -5.75548, 8)
+
+[sub_resource type="TileSet" id="TileSet_b0vvs"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_k0mew")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dj4wq"]
 texture = ExtResource("2_ok6xr")
@@ -127,6 +137,12 @@ offset_right = 4224.0
 offset_bottom = 1080.0
 texture = ExtResource("1_ok6xr")
 stretch_mode = 1
+
+[node name="SpikeMap" type="TileMapLayer" parent="." unique_id=1073100917]
+texture_filter = 1
+scale = Vector2(3.018, 3.018)
+tile_map_data = PackedByteArray("AAAFAA8AAAAAAAAAAAAGAA8AAAAAAAAAAAAHAA8AAAAAAAAAAABeAAsAAAAAAAAAAABfAAsAAAAAAAAAAABgAAsAAAAAAAAAAABmAAcAAAAAAAAAAABlAAcAAAAAAAAAAAA8AAgAAAAAAAAAAAA9AAgAAAAAAAAAAAA3AAgAAAAAAAAAAAA2AAgAAAAAAAAAAAAxAAgAAAAAAAAAAAAyAAgAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_b0vvs")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=999694918]
 texture_filter = 1

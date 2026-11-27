@@ -38,12 +38,14 @@ tile_size = Vector2i(710, 710)
 physics_layer_0/collision_layer = 1
 sources/3 = SubResource("TileSetAtlasSource_2r1tl")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lgguw"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_plydf"]
 texture = ExtResource("3_5ntmo")
 0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.036044, 3.4173164, 3.5971737, 2.8777409, 6.115196, 8, -5.75548, 8)
 
 [sub_resource type="TileSet" id="TileSet_crlut"]
-sources/0 = SubResource("TileSetAtlasSource_lgguw")
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_plydf")
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2r1tl"]
 atlas = ExtResource("5_nkeig")
@@ -143,6 +145,8 @@ tile_set = SubResource("TileSet_8a7m2")
 
 [node name="SpikeMap" type="TileMapLayer" parent="." unique_id=1301457806]
 texture_filter = 1
+scale = Vector2(3.018, 3.018)
+tile_map_data = PackedByteArray("AAAFAA8AAAAAAAAAAAAGAA8AAAAAAAAAAAAHAA8AAAAAAAAAAABeAAsAAAAAAAAAAABfAAsAAAAAAAAAAABgAAsAAAAAAAAAAABmAAcAAAAAAAAAAABlAAcAAAAAAAAAAAA=")
 tile_set = SubResource("TileSet_crlut")
 
 [node name="Player" parent="." unique_id=427510463 instance=ExtResource("3_plydf")]
