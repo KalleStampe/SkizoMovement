@@ -7,14 +7,22 @@ extends Node2D
 @onready var timer: Timer = $HUD/Timer
 @onready var total_time_seconds : int = 0
 
+
 #signal level_complete_time(minutes:int, seconds:int)
 
+<<<<<<< Updated upstream
 var level: int = 2
+=======
+var level: int = 1
+>>>>>>> Stashed changes
 const final_level = 3
 var score: int = 0
 var current_level_root: Node = null
 var minutes = 0
 var seconds = 0
+var best_time_int = INF
+var best_times: Dictionary = {}
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	#setup level
@@ -91,17 +99,35 @@ func _on_exit_body_entered(body: Node2D) -> void:
 	var highscore_screen = load("res://scenes/highscores/highscore%s.tscn" % level).instantiate()
 	add_child(highscore_screen)
 	
+	#pb
+	var is_pb: bool = not best_times.has(level) or total_time_seconds < best_times[level]
+	if is_pb:
+		best_times[level] = total_time_seconds
+	
+	
+	var best_minutes = int(best_time_int/ 60)
+	var best_seconds = best_time_int - best_minutes * 60
+	
+	var best: int = best_times[level]
 	highscore_screen.get_node("%BestTime").text = "%d:%02d"% [minutes, seconds]
-
+	highscore_screen.get_node("%level_time").text = "%d:%02d"% [minutes, seconds]
 	
 	highscore_screen.get_node ("%ContinueButton").continue_requested.connect(func():
 		highscore_screen.queue_free()
 		hud.show()
-		next_level(), CONNECT_ONE_SHOT)
+		next_level(false), CONNECT_ONE_SHOT)
+		
+	highscore_screen.get_node ("%RetryButton").retry_requested.connect(func():
+		highscore_screen.queue_free()
+		hud.show()
+		next_level(true), CONNECT_ONE_SHOT)
 	
-func next_level():
+func next_level(retry: bool):
 	if level < final_level:
-		level += 1
+		
+		level +=1
+		if retry:
+			level -= 1
 		await _load_level(level, false, false, true, true)
 		timer.start()
 	else:

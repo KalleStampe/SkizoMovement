@@ -2,6 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://p0n4vkn867gf" path="res://assets/fonts/Square-Black.ttf" id="1_6xasa"]
 [ext_resource type="PackedScene" uid="uid://cpdp7dncq8ya4" path="res://scenes/continue_button.tscn" id="2_ph3i8"]
+[ext_resource type="Script" uid="uid://cugjqmowh8c6j" path="res://scenes/highscores/retry_button.gd" id="3_ph3i8"]
 [ext_resource type="Texture2D" uid="uid://dkockvovea65r" path="res://assets/images/backgrounds/Blue.png" id="3_ympmc"]
 
 [sub_resource type="GDScript" id="GDScript_l46w6"]
@@ -50,9 +51,25 @@ theme_override_font_sizes/font_size = 80
 text = "Best time:"
 horizontal_alignment = 1
 
+[node name="level_time" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1526984371]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_6xasa")
+theme_override_font_sizes/font_size = 46
+text = "Level time:"
+horizontal_alignment = 1
+
 [node name="ContinueButton" parent="CanvasLayer/VBoxContainer" unique_id=390922012 instance=ExtResource("2_ph3i8")]
 unique_name_in_owner = true
 layout_mode = 2
+
+[node name="RetryButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=423482087]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_6xasa")
+theme_override_font_sizes/font_size = 50
+text = "Retry"
+script = ExtResource("3_ph3i8")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1706929853]
 zoom = Vector2(5, 5)
@@ -61,3 +78,5 @@ zoom = Vector2(5, 5)
 position = Vector2(488.00006, 266.50012)
 scale = Vector2(45.500004, 26.796877)
 texture = ExtResource("3_ympmc")
+
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/RetryButton" to="CanvasLayer/VBoxContainer/RetryButton" method="_on_pressed"]
