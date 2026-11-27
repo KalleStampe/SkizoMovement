@@ -10,11 +10,8 @@ extends Node2D
 
 #signal level_complete_time(minutes:int, seconds:int)
 
-<<<<<<< Updated upstream
-var level: int = 2
-=======
-var level: int = 1
->>>>>>> Stashed changes
+var level: int = 3
+
 const final_level = 3
 var score: int = 0
 var current_level_root: Node = null
