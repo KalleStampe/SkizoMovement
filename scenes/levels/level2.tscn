@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://dxe1cf4x1lm7k"]
 
+[ext_resource type="PackedScene" uid="uid://wppnxipax2a" path="res://scenes/killzone.tscn" id="1_dj4wq"]
 [ext_resource type="Texture2D" uid="uid://dkockvovea65r" path="res://assets/images/backgrounds/Blue.png" id="1_ok6xr"]
 [ext_resource type="Texture2D" uid="uid://j48fo1pjddnq" path="res://assets/images/tilemap/Computer spil - tiles - ægte rigtig.png" id="2_ok6xr"]
 [ext_resource type="PackedScene" uid="uid://dl61bevaqmdte" path="res://scenes/player.tscn" id="3_k0mew"]
@@ -116,7 +117,9 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xxuwf"]
 size = Vector2(24.444336, 154.99997)
 
-[node name="LevelRoot" type="Node2D" unique_id=1610400739]
+[node name="LevelRoot2" type="Node2D" unique_id=1610400739]
+
+[node name="Killzone" parent="." unique_id=1975176476 instance=ExtResource("1_dj4wq")]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=762525991]
 texture_filter = 1
