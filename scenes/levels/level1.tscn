@@ -167,13 +167,13 @@ limit_right = 5200
 [node name="Enemies" type="Node2D" parent="." unique_id=7297140]
 
 [node name="Snail" parent="Enemies" unique_id=1750437873 instance=ExtResource("5_nfihu")]
-position = Vector2(2688, 96)
+position = Vector2(2688, 111.00001)
 
 [node name="Snail2" parent="Enemies" unique_id=1146726802 instance=ExtResource("5_nfihu")]
-position = Vector2(1728, 446.00003)
+position = Vector2(1729.0001, 448)
 
 [node name="Snail3" parent="Enemies" unique_id=1545147978 instance=ExtResource("5_nfihu")]
-position = Vector2(5040, 976)
+position = Vector2(5040, 977)
 
 [node name="Apples" type="Node2D" parent="." unique_id=1457333153]
 position = Vector2(3024, 864)

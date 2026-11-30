@@ -124,7 +124,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xxuwf"]
-size = Vector2(24.444336, 154.99997)
+size = Vector2(24.444336, 264.16663)
 
 [node name="LevelRoot2" type="Node2D" unique_id=1610400739]
 
@@ -171,7 +171,7 @@ position = Vector2(912, 528)
 
 [node name="flag" type="AnimatedSprite2D" parent="." unique_id=575316135]
 texture_filter = 1
-position = Vector2(1872, 864)
+position = Vector2(4083.0002, 377.00003)
 scale = Vector2(1.8, 1.8)
 sprite_frames = SubResource("SpriteFrames_rwko0")
 autoplay = "default"
@@ -181,7 +181,7 @@ position = Vector2(1306.6667, -186.66666)
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="flag/Exit" unique_id=305287179]
-position = Vector2(-2.2219238, -48.055573)
+position = Vector2(-1308.3335, 109.30551)
 shape = SubResource("RectangleShape2D_xxuwf")
 
 [connection signal="body_entered" from="flag/Exit" to="Player" method="_on_exit_body_entered"]
