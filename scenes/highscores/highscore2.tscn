@@ -30,6 +30,17 @@ script = SubResource("GDScript_l46w6")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1996514262]
 
+[node name="Devtime" type="Label" parent="CanvasLayer" unique_id=81347612]
+offset_left = 217.0
+offset_top = 240.0
+offset_right = 735.0
+offset_bottom = 320.0
+rotation = -0.2146755
+theme_override_fonts/font = ExtResource("1_6xasa")
+theme_override_font_sizes/font_size = 80
+text = "Dev Time: 13!!!"
+horizontal_alignment = 1
+
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=1300303985]
 anchors_preset = 8
 anchor_left = 0.5
@@ -75,8 +86,8 @@ script = ExtResource("3_ph3i8")
 zoom = Vector2(5, 5)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1734461540]
-position = Vector2(488.00006, 266.50012)
-scale = Vector2(45.500004, 26.796877)
+position = Vector2(1591, 916.1034)
+scale = Vector2(79.96875, 47.096977)
 texture = ExtResource("3_ympmc")
 
 [connection signal="pressed" from="CanvasLayer/VBoxContainer/RetryButton" to="CanvasLayer/VBoxContainer/RetryButton" method="_on_pressed"]
