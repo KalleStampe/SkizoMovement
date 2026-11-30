@@ -1,16 +1,16 @@
-[gd_scene format=4 uid="uid://cejf8wgv4fx0i"]
+[gd_scene format=4 uid="uid://dsyfnnfryh8mn"]
 
-[ext_resource type="Texture2D" uid="uid://j48fo1pjddnq" path="res://assets/images/tilemap/Computer spil - tiles - ægte rigtig.png" id="1_f7rt6"]
-[ext_resource type="Texture2D" uid="uid://dkockvovea65r" path="res://assets/images/backgrounds/Blue.png" id="1_frjko"]
-[ext_resource type="PackedScene" uid="uid://dl61bevaqmdte" path="res://scenes/player.tscn" id="3_8w0pe"]
-[ext_resource type="Texture2D" uid="uid://1cu2e2d8v012" path="res://assets/images/Traps/Spikes/Idle.png" id="4_8w0pe"]
-[ext_resource type="PackedScene" uid="uid://d3dfvvdkb01dy" path="res://scenes/apple.tscn" id="5_hadiw"]
-[ext_resource type="Texture2D" uid="uid://nu01r5earu5a" path="res://assets/images/tilemap/Checkpoint (Flag Idle)(64x64).png" id="6_72x3h"]
-[ext_resource type="PackedScene" uid="uid://b8qoujh2vsvc1" path="res://scenes/movingplatform.tscn" id="6_frjko"]
-[ext_resource type="PackedScene" uid="uid://wppnxipax2a" path="res://scenes/killzone.tscn" id="7_f7rt6"]
+[ext_resource type="PackedScene" uid="uid://wppnxipax2a" path="res://scenes/killzone.tscn" id="1_v68s8"]
+[ext_resource type="Texture2D" uid="uid://dkockvovea65r" path="res://assets/images/backgrounds/Blue.png" id="2_iknme"]
+[ext_resource type="Texture2D" uid="uid://j48fo1pjddnq" path="res://assets/images/tilemap/Computer spil - tiles - ægte rigtig.png" id="3_hoj4u"]
+[ext_resource type="Texture2D" uid="uid://1cu2e2d8v012" path="res://assets/images/Traps/Spikes/Idle.png" id="4_q5cp0"]
+[ext_resource type="PackedScene" uid="uid://dl61bevaqmdte" path="res://scenes/player.tscn" id="5_7jlly"]
+[ext_resource type="PackedScene" uid="uid://d3dfvvdkb01dy" path="res://scenes/apple.tscn" id="6_43g3n"]
+[ext_resource type="Texture2D" uid="uid://nu01r5earu5a" path="res://assets/images/tilemap/Checkpoint (Flag Idle)(64x64).png" id="7_xodsn"]
+[ext_resource type="PackedScene" uid="uid://b8qoujh2vsvc1" path="res://scenes/movingplatform.tscn" id="8_58g6y"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f7rt6"]
-texture = ExtResource("1_f7rt6")
+texture = ExtResource("3_hoj4u")
 texture_region_size = Vector2i(710, 710)
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-355, -336, 355, -336, 355, 355, -355, 355)
@@ -38,7 +38,7 @@ physics_layer_0/collision_layer = 1
 sources/3 = SubResource("TileSetAtlasSource_f7rt6")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7eb4w"]
-texture = ExtResource("4_8w0pe")
+texture = ExtResource("4_q5cp0")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.036044, 3.4173164, 3.5971737, 2.8777409, 6.115196, 8, -5.75548, 8)
 
@@ -47,43 +47,43 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_7eb4w")
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2r1tl"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(0, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8a7m2"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(64, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_plydf"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(128, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5ntmo"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(192, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nkeig"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(256, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nfihu"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(320, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lgguw"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(384, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jprdt"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(448, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ps2vj"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(512, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sbmf2"]
-atlas = ExtResource("6_72x3h")
+atlas = ExtResource("7_xodsn")
 region = Rect2(576, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rwko0"]
@@ -129,13 +129,13 @@ size = Vector2(20, 145)
 
 [node name="LevelRoot" type="Node2D" unique_id=1610400739]
 
-[node name="Killzone2" parent="." unique_id=1975176476 instance=ExtResource("7_f7rt6")]
+[node name="Killzone2" parent="." unique_id=1975176476 instance=ExtResource("1_v68s8")]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=762525991]
 texture_filter = 1
 offset_right = 2928.0
 offset_bottom = 1080.0
-texture = ExtResource("1_frjko")
+texture = ExtResource("2_iknme")
 stretch_mode = 1
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1072393664]
@@ -146,16 +146,11 @@ tile_set = SubResource("TileSet_7eb4w")
 
 [node name="SpikeMap" type="TileMapLayer" parent="." unique_id=464299812]
 texture_filter = 1
-<<<<<<< HEAD
-scale = Vector2(44.382355, 44.382355)
-tile_map_data = PackedByteArray("AABeAAsAAAAAAAAAAABfAAsAAAAAAAAAAABgAAsAAAAAAAAAAABmAAcAAAAAAAAAAABlAAcAAAAAAAAAAAAYAA4AAAAAAAAAAAAmAAUAAAAAAAAAAAAnAAUAAAAAAAAAAAAJAAoAAAAAAAAAAAAKAAoAAAAAAAAAAAALAAoAAAAAAAAAAAAoAAUAAAAAAAAAAAAeAAkAAAAAAAAAAAAfAAkAAAAAAAAAAAAXAAQAAAAAAAAAAAAYAAQAAAAAAAAAAAA=")
-=======
 scale = Vector2(3.0180004, 3.0180004)
 tile_map_data = PackedByteArray("AABeAAsAAAAAAAAAAABfAAsAAAAAAAAAAABgAAsAAAAAAAAAAABmAAcAAAAAAAAAAABlAAcAAAAAAAAAAAAYAA4AAAAAAAAAAAAmAAUAAAAAAAAAAAAnAAUAAAAAAAAAAAAJAAoAAAAAAAAAAAAKAAoAAAAAAAAAAAALAAoAAAAAAAAAAAAoAAUAAAAAAAAAAAAeAAkAAAAAAAAAAAAfAAkAAAAAAAAAAAA=")
->>>>>>> f19b717bc988e0028e41b0ed14b804f6dfad3fc8
 tile_set = SubResource("TileSet_hadiw")
 
-[node name="Player" parent="." unique_id=427510463 instance=ExtResource("3_8w0pe")]
+[node name="Player" parent="." unique_id=427510463 instance=ExtResource("5_7jlly")]
 position = Vector2(16, 528)
 
 [node name="Camera2D" parent="Player" index="5" unique_id=667573651]
@@ -165,10 +160,10 @@ limit_right = 5380
 
 [node name="Apples" type="Node2D" parent="." unique_id=1457333153]
 
-[node name="apple" parent="Apples" unique_id=1681090157 instance=ExtResource("5_hadiw")]
+[node name="apple" parent="Apples" unique_id=1681090157 instance=ExtResource("6_43g3n")]
 position = Vector2(565, 497)
 
-[node name="apple2" parent="Apples" unique_id=1071266222 instance=ExtResource("5_hadiw")]
+[node name="apple2" parent="Apples" unique_id=1071266222 instance=ExtResource("6_43g3n")]
 position = Vector2(908, 478)
 
 [node name="flag" type="AnimatedSprite2D" parent="." unique_id=575316135]
@@ -189,16 +184,16 @@ shape = SubResource("RectangleShape2D_xxuwf")
 [node name="movingplatforms" type="Node2D" parent="." unique_id=470736376]
 position = Vector2(64, 11)
 
-[node name="movingplatform" parent="movingplatforms" unique_id=862706025 instance=ExtResource("6_frjko")]
+[node name="movingplatform" parent="movingplatforms" unique_id=862706025 instance=ExtResource("8_58g6y")]
 position = Vector2(2096, 709)
 
-[node name="movingplatform2" parent="movingplatforms" unique_id=150259611 instance=ExtResource("6_frjko")]
+[node name="movingplatform2" parent="movingplatforms" unique_id=150259611 instance=ExtResource("8_58g6y")]
 position = Vector2(2624, 325)
 
-[node name="movingplatform3" parent="movingplatforms" unique_id=1276307823 instance=ExtResource("6_frjko")]
+[node name="movingplatform3" parent="movingplatforms" unique_id=1276307823 instance=ExtResource("8_58g6y")]
 position = Vector2(2624, 517)
 
-[node name="Killzone" parent="." unique_id=1297975597 instance=ExtResource("7_f7rt6")]
+[node name="Killzone" parent="." unique_id=1297975597 instance=ExtResource("1_v68s8")]
 position = Vector2(1172, 1080)
 
 [connection signal="body_entered" from="flag/Exit" to="Player" method="_on_exit_body_entered"]
