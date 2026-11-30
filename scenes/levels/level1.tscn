@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dkockvovea65r" path="res://assets/images/backgrounds/Blue.png" id="1_2r1tl"]
 [ext_resource type="Texture2D" uid="uid://j48fo1pjddnq" path="res://assets/images/tilemap/Computer spil - tiles - ægte rigtig.png" id="2_2r1tl"]
+[ext_resource type="Texture2D" uid="uid://cae60evnakk75" path="res://assets/images/UI/Design uden navn (20).png" id="2_5ntmo"]
 [ext_resource type="Texture2D" uid="uid://1cu2e2d8v012" path="res://assets/images/Traps/Spikes/Idle.png" id="3_5ntmo"]
 [ext_resource type="PackedScene" uid="uid://dl61bevaqmdte" path="res://scenes/player.tscn" id="3_plydf"]
 [ext_resource type="PackedScene" uid="uid://d3dfvvdkb01dy" path="res://scenes/apple.tscn" id="4_5ntmo"]
@@ -126,7 +127,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xxuwf"]
-size = Vector2(20, 53.33333)
+size = Vector2(20, 87.41666)
 
 [node name="LevelRoot2" type="Node2D" unique_id=1610400739]
 
@@ -136,6 +137,14 @@ offset_right = 5232.0
 offset_bottom = 1080.0
 texture = ExtResource("1_2r1tl")
 stretch_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1334937258]
+offset_left = 48.0
+offset_top = 144.0
+offset_right = 1157.3334
+offset_bottom = 768.0
+texture = ExtResource("2_5ntmo")
+expand_mode = 1
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=489458685]
 texture_filter = 1
@@ -180,7 +189,7 @@ position = Vector2(1273, 493)
 
 [node name="flag" type="AnimatedSprite2D" parent="." unique_id=575316135]
 texture_filter = 1
-position = Vector2(4368, 864)
+position = Vector2(5196.9995, 117)
 scale = Vector2(2.400001, 2.3999999)
 sprite_frames = SubResource("SpriteFrames_rwko0")
 autoplay = "default"
@@ -190,7 +199,7 @@ position = Vector2(100.000046, -60.000015)
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="flag/Exit" unique_id=305287179]
-position = Vector2(-99.999954, 72.00001)
+position = Vector2(-100, 54.958344)
 shape = SubResource("RectangleShape2D_xxuwf")
 
 [node name="movingplatforms" type="Node2D" parent="." unique_id=470736376]

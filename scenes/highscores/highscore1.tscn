@@ -75,8 +75,8 @@ script = ExtResource("3_7eo6x")
 zoom = Vector2(5, 5)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1734461540]
-position = Vector2(713.75006, 481.50006)
-scale = Vector2(53.039063, 36.265625)
+position = Vector2(15573.374, 10753.388)
+scale = Vector2(533.082, 364.4965)
 texture = ExtResource("3_wevvp")
 
 [connection signal="pressed" from="CanvasLayer/VBoxContainer/RetryButton" to="." method="_on_retry_button_pressed"]
