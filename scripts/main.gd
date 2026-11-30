@@ -18,14 +18,14 @@ var current_level_root: Node = null
 var minutes = 0
 var seconds = 0
 var best_times: Dictionary = {}
-
+var level_mana = {"1": 75, "2":25, "3": 25}
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	#setup level
 	fade.modulate.a = 1.0
 	
 	current_level_root = get_node("LevelRoot")
-	await _load_level(level, true, false, false, true)
+	await _load_level(level, true, false, true, true)
 	timer.start()
 
 
@@ -44,7 +44,7 @@ func _load_level(level_number: int, first_load: bool, reset_score: bool, reset_m
 		timer_display.text = "0:00"
 	if reset_mana:
 		mana_label.text = "0"
-		Globals.mana = Globals.MAX_MANA
+		Globals.mana = level_mana[str(level)]
 	if current_level_root:
 		current_level_root.queue_free()
 		
