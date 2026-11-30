@@ -10,7 +10,7 @@ extends Node2D
 
 #signal level_complete_time(minutes:int, seconds:int)
 
-var level: int = 1
+var level: int = 3
 
 const final_level = 3
 var score: int = 0
@@ -18,7 +18,7 @@ var current_level_root: Node = null
 var minutes = 0
 var seconds = 0
 var best_times: Dictionary = {}
-var level_mana = {"1": 75, "2":25, "3": 25}
+var level_mana = {"1": 75, "2":25, "3": 50}
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	#setup level
